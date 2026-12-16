@@ -1,0 +1,8 @@
+{
+  "name": "ai-skills",
+  "version": "1.0.0",
+  "private": true,
+  "description": "정리한 AI 스킬과 플러그인을 한 번에 또는 분야별로 설치합니다.",
+  "type": "module",
+  "bin": { "ai-skills": "install.mjs" }
+}

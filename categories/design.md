@@ -1,6 +1,6 @@
 # 디자인·시각화
 
-| 스킬 | 역할 | 목적 |
-|---|---|---|
-| [unslop-anything](https://github.com/erkamyaman/unslop-anything) | AI로 만든 티가 나는 화면을 찾아서 고쳐 준다 | 화면이 템플릿처럼 보일 때 |
-| [anatomy](https://github.com/wheresryan22/anatomy) | 기술 개념을 입체 SVG 그림으로 그려 준다 | 문서나 블로그에 설명 그림이 필요할 때 |
+| 스킬 | 역할 | 목적 | 이렇게 씁니다 |
+|---|---|---|---|
+| [unslop-anything](https://github.com/erkamyaman/unslop-anything) | AI로 만든 티가 나는 화면을 찾아서 고쳐 준다 | 화면이 템플릿처럼 보일 때 | `/unslop-anything review 홈 화면` → 24점 만점 점수와 고칠 곳 목록. `treat`로 바꾸면 직접 고침 |
+| [anatomy](https://github.com/wheresryan22/anatomy) | 기술 개념을 입체 SVG 그림으로 그려 준다 | 문서나 블로그에 설명 그림이 필요할 때 | "로드 밸런서가 요청을 서버 세 대로 나누는 과정을 아이소메트릭 그림으로 그려줘" |
