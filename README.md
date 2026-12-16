@@ -1,12 +1,12 @@
 # AI Skills
 
-GitHub나 플러그인 마켓에서 받아 쓰는 스킬 목록입니다. 직접 만든 스킬은 Agent Dock에서 관리하므로 여기에 넣지 않습니다.
+Claude Code, Codex 같은 AI 코딩 에이전트에서 쓰는 스킬과 플러그인을 분야별로 모았습니다. 모두 GitHub나 플러그인 마켓에 공개된 것입니다.
 
 | 분야 | 스킬 |
 |---|---|
 | [디자인·시각화](categories/design.md) | unslop-anything, anatomy |
 | [개발](categories/development.md) | superpowers, ponytail, ralph-loop |
-| [글쓰기](categories/writing.md) | humanizer |
+| [글쓰기](categories/writing.md) | humanizer, stop-slop-ko |
 | [문서·지식 관리](categories/knowledge.md) | obsidian-second-brain, convert-documents-to-markdown |
 | [스킬 관리](categories/tools.md) | find-skills |
 | [국내 서비스](categories/korea.md) | k-skill |
@@ -31,13 +31,9 @@ npx -y github:plumpsqrl9744/ai-skills --list
 |---|---|
 | `design` | unslop-anything, anatomy |
 | `development` | superpowers, ponytail, ralph-loop (플러그인, Claude Code 필요) |
-| `writing` | humanizer |
+| `writing` | humanizer, stop-slop-ko (플러그인, Claude Code 필요) |
 | `knowledge` | obsidian-second-brain, convert-documents-to-markdown |
 | `tools` | find-skills |
 | `korea` | k-skill (플러그인, Claude Code 필요) |
 
 하나만 받을 때는 각 스킬 링크의 설치 방법을 따릅니다. 목록은 `skills.json`에 있고, 설치 스크립트는 이 파일을 읽습니다.
-
-## 기록 규칙
-
-스킬 하나는 분야 하나에만 넣고, 역할은 그 스킬의 README를 읽고 씁니다.

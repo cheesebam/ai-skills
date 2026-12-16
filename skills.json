@@ -1,26 +1,97 @@
 {
   "categories": {
-    "design": { "name": "디자인·시각화", "skills": [
-      { "name": "unslop-anything", "type": "skill", "source": "erkamyaman/unslop-anything" },
-      { "name": "anatomy", "type": "skill", "source": "wheresryan22/anatomy" }
-    ] },
-    "development": { "name": "개발", "skills": [
-      { "name": "superpowers", "type": "plugin", "plugin": "superpowers@claude-plugins-official", "marketplace": "anthropics/claude-plugins-official" },
-      { "name": "ponytail", "type": "plugin", "plugin": "ponytail@ponytail", "marketplace": "DietrichGebert/ponytail" },
-      { "name": "ralph-loop", "type": "plugin", "plugin": "ralph-loop@claude-plugins-official", "marketplace": "anthropics/claude-plugins-official" }
-    ] },
-    "writing": { "name": "글쓰기", "skills": [
-      { "name": "humanizer", "type": "skill", "source": "blader/humanizer" }
-    ] },
-    "knowledge": { "name": "문서·지식 관리", "skills": [
-      { "name": "obsidian-second-brain", "type": "skill", "source": "eugeniughelbur/obsidian-second-brain", "note": "설치 후 볼트 연결: bash ~/.claude/skills/obsidian-second-brain/scripts/setup.sh \"<볼트 경로>\"" },
-      { "name": "convert-documents-to-markdown", "type": "skill", "source": "firecrawl/anydoc", "skill": "convert-documents-to-markdown" }
-    ] },
-    "tools": { "name": "스킬 관리", "skills": [
-      { "name": "find-skills", "type": "skill", "source": "vercel-labs/skills", "skill": "find-skills" }
-    ] },
-    "korea": { "name": "국내 서비스", "skills": [
-      { "name": "k-skill", "type": "plugin", "plugin": "k-skill@k-skill", "marketplace": "NomaDamas/k-skill" }
-    ] }
+    "design": {
+      "name": "디자인·시각화",
+      "skills": [
+        {
+          "name": "unslop-anything",
+          "type": "skill",
+          "source": "erkamyaman/unslop-anything"
+        },
+        {
+          "name": "anatomy",
+          "type": "skill",
+          "source": "wheresryan22/anatomy"
+        }
+      ]
+    },
+    "development": {
+      "name": "개발",
+      "skills": [
+        {
+          "name": "superpowers",
+          "type": "plugin",
+          "plugin": "superpowers@claude-plugins-official",
+          "marketplace": "anthropics/claude-plugins-official"
+        },
+        {
+          "name": "ponytail",
+          "type": "plugin",
+          "plugin": "ponytail@ponytail",
+          "marketplace": "DietrichGebert/ponytail"
+        },
+        {
+          "name": "ralph-loop",
+          "type": "plugin",
+          "plugin": "ralph-loop@claude-plugins-official",
+          "marketplace": "anthropics/claude-plugins-official"
+        }
+      ]
+    },
+    "writing": {
+      "name": "글쓰기",
+      "skills": [
+        {
+          "name": "humanizer",
+          "type": "skill",
+          "source": "blader/humanizer"
+        },
+        {
+          "name": "stop-slop-ko",
+          "type": "plugin",
+          "plugin": "stop-slop-ko@stop-slop-ko",
+          "marketplace": "leeandev/stop-slop-ko"
+        }
+      ]
+    },
+    "knowledge": {
+      "name": "문서·지식 관리",
+      "skills": [
+        {
+          "name": "obsidian-second-brain",
+          "type": "skill",
+          "source": "eugeniughelbur/obsidian-second-brain",
+          "note": "설치 후 볼트 연결: bash ~/.claude/skills/obsidian-second-brain/scripts/setup.sh \"<볼트 경로>\""
+        },
+        {
+          "name": "convert-documents-to-markdown",
+          "type": "skill",
+          "source": "firecrawl/anydoc",
+          "skill": "convert-documents-to-markdown"
+        }
+      ]
+    },
+    "tools": {
+      "name": "스킬 관리",
+      "skills": [
+        {
+          "name": "find-skills",
+          "type": "skill",
+          "source": "vercel-labs/skills",
+          "skill": "find-skills"
+        }
+      ]
+    },
+    "korea": {
+      "name": "국내 서비스",
+      "skills": [
+        {
+          "name": "k-skill",
+          "type": "plugin",
+          "plugin": "k-skill@k-skill",
+          "marketplace": "NomaDamas/k-skill"
+        }
+      ]
+    }
   }
 }
