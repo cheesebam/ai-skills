@@ -1,5 +1,13 @@
 # 디자인·시각화
 
+화면 디자인을 점검해 고치거나, 설명용 그림을 만드는 스킬입니다. 만든 화면이 다른 서비스와 비슷해 보일 때, 문서에 넣을 그림이 필요할 때 씁니다.
+
+이 분야를 한 번에 받는 명령입니다.
+
+```bash
+npx -y github:plumpsqrl9744/ai-skills design
+```
+
 | 스킬 | 역할 | 목적 | 이렇게 씁니다 |
 |---|---|---|---|
 | [unslop-anything](https://github.com/erkamyaman/unslop-anything) | AI로 만든 티가 나는 화면을 찾아서 고쳐 준다 | 화면이 템플릿처럼 보일 때 | `/unslop-anything review 홈 화면` → 24점 만점 점수와 고칠 곳 목록. `treat`로 바꾸면 직접 고침 |
