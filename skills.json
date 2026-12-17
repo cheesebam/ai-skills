@@ -12,6 +12,12 @@
           "name": "anatomy",
           "type": "skill",
           "source": "wheresryan22/anatomy"
+        },
+        {
+          "name": "frontend-design",
+          "type": "plugin",
+          "marketplace": "anthropics/claude-plugins-official",
+          "plugin": "frontend-design@claude-plugins-official"
         }
       ]
     },
@@ -35,6 +41,23 @@
           "type": "plugin",
           "plugin": "ralph-loop@claude-plugins-official",
           "marketplace": "anthropics/claude-plugins-official"
+        },
+        {
+          "name": "context7",
+          "type": "plugin",
+          "marketplace": "anthropics/claude-plugins-official",
+          "plugin": "context7@claude-plugins-official"
+        }
+      ]
+    },
+    "testing": {
+      "name": "테스트·검증",
+      "skills": [
+        {
+          "name": "chrome-devtools-mcp",
+          "type": "plugin",
+          "plugin": "chrome-devtools-mcp@chrome-devtools-plugins",
+          "marketplace": "ChromeDevTools/chrome-devtools-mcp"
         }
       ]
     },

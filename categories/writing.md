@@ -5,7 +5,7 @@ AI가 쓴 글에서 티 나는 표현을 걷어 내는 스킬입니다. 영어 �
 이 분야를 한 번에 받는 명령입니다.
 
 ```bash
-npx -y github:plumpsqrl9744/ai-skills writing
+npx -y github:cheesebam/ai-skills writing
 ```
 
 | 스킬 | 역할 | 목적 | 이렇게 씁니다 |

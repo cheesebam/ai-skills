@@ -5,7 +5,7 @@
 이 분야를 한 번에 받는 명령입니다.
 
 ```bash
-npx -y github:plumpsqrl9744/ai-skills tools
+npx -y github:cheesebam/ai-skills tools
 ```
 
 | 스킬 | 역할 | 목적 | 이렇게 씁니다 |

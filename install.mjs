@@ -1,8 +1,8 @@
 #!/usr/bin/env node
 // skills.json에 정리한 스킬을 한 번에, 또는 분야별로 설치합니다.
-//   npx -y github:plumpsqrl9744/ai-skills              전부 설치
-//   npx -y github:plumpsqrl9744/ai-skills design       분야 하나 (여러 개는 띄어서)
-//   npx -y github:plumpsqrl9744/ai-skills --list       분야와 스킬 목록만 보기
+//   npx -y github:cheesebam/ai-skills              전부 설치
+//   npx -y github:cheesebam/ai-skills design       분야 하나 (여러 개는 띄어서)
+//   npx -y github:cheesebam/ai-skills --list       분야와 스킬 목록만 보기
 // 스킬은 skills CLI(npx skills add)로, 플러그인은 Claude Code CLI(claude plugin)로 설치합니다.
 import { readFileSync } from 'node:fs';
 import { spawnSync } from 'node:child_process';
