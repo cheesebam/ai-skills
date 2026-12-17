@@ -1,13 +1,13 @@
-# 국내 서비스
+# Korean services
 
-기차 예매, 중고 거래, 쇼핑, 정부 민원처럼 국내 서비스를 AI에게 맡길 때 쓰는 플러그인입니다. Claude Code가 있어야 합니다.
+A plugin for handing Korean services to an agent: train tickets, second-hand marketplaces, shopping and government services. [Claude Code](https://docs.claude.com/en/docs/claude-code) is required.
 
-이 분야를 한 번에 받는 명령입니다.
+Install this category:
 
 ```bash
 npx @cheesebam/ai-skills korea
 ```
 
-| 스킬 | 역할 | 목적 | 이렇게 씁니다 |
+| Skill | What it does | When to use it | Example |
 |---|---|---|---|
-| [k-skill](https://github.com/NomaDamas/k-skill) (플러그인) | SRT·KTX 예매, 당근, 쿠팡, 정부24 같은 국내 서비스용 스킬 90여 개 | 국내 서비스 검색, 예약, 조회를 맡길 때 | "내일 아침 8시쯤 서울에서 부산 가는 KTX 찾아줘" |
+| [k-skill](https://github.com/NomaDamas/k-skill) (plugin) | About 90 skills for Korean services such as SRT/KTX booking, Daangn, Coupang and Gov24 | Searching, booking or looking things up on Korean services | "Find a KTX from Seoul to Busan around 8 a.m. tomorrow" |

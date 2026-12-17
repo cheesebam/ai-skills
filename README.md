@@ -66,7 +66,7 @@ Plugins need [Claude Code](https://docs.claude.com/en/docs/claude-code). After i
 bash ~/.claude/skills/obsidian-second-brain/scripts/setup.sh "<vault path>"
 ```
 
-Korean descriptions with usage examples are in [`categories/`](https://github.com/cheesebam/ai-skills/tree/main/categories).
+Per-category guides with usage examples are in [`categories/`](https://github.com/cheesebam/ai-skills/tree/main/categories).
 
 ## Installing a single entry
 

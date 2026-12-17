@@ -1,13 +1,13 @@
-# 스킬 관리
+# Skill management
 
-다른 스킬을 찾고 설치할 때 쓰는 스킬입니다.
+A skill for finding and installing other skills.
 
-이 분야를 한 번에 받는 명령입니다.
+Install this category:
 
 ```bash
 npx @cheesebam/ai-skills tools
 ```
 
-| 스킬 | 역할 | 목적 | 이렇게 씁니다 |
+| Skill | What it does | When to use it | Example |
 |---|---|---|---|
-| [find-skills](https://github.com/vercel-labs/skills) | 원하는 기능에 맞는 스킬을 찾아서 설치해 준다 | 새 스킬이 필요할 때 | "PDF 보고서 만드는 스킬 있어?" → 후보 스킬과 설치 명령 |
+| [find-skills](https://github.com/vercel-labs/skills) | Searches for a skill that fits the task and installs it | You need a capability you don't have yet | "Is there a skill for building PDF reports?" → candidate skills and their install commands |
