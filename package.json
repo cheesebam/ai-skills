@@ -1,14 +1,15 @@
 {
   "name": "@cheesebam/ai-skills",
-  "version": "1.0.0",
-  "description": "정리한 AI 스킬과 플러그인을 한 번에 또는 분야별로 설치합니다.",
+  "version": "1.0.1",
+  "description": "Install a curated set of AI coding agent skills and plugins (Claude Code, Codex) in one command, all at once or by category.",
   "type": "module",
   "bin": {
     "ai-skills": "install.mjs"
   },
   "files": [
     "install.mjs",
-    "skills.json"
+    "skills.json",
+    "LICENSE"
   ],
   "repository": {
     "type": "git",
@@ -20,12 +21,20 @@
     "codex",
     "agent-skills",
     "skills",
-    "plugins"
+    "plugins",
+    "claude",
+    "mcp",
+    "ai-agents"
   ],
   "engines": {
     "node": ">=18"
   },
   "publishConfig": {
     "access": "public"
+  },
+  "license": "MIT",
+  "author": "cheesebam",
+  "bugs": {
+    "url": "https://github.com/cheesebam/ai-skills/issues"
   }
 }

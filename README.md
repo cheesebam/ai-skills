@@ -1,41 +1,77 @@
 # AI Skills
 
-Claude Code, Codex 같은 AI 코딩 에이전트에서 쓰는 스킬과 플러그인을 분야별로 모았습니다. 모두 GitHub나 플러그인 마켓에 공개된 것입니다.
+[![npm](https://img.shields.io/npm/v/@cheesebam/ai-skills)](https://www.npmjs.com/package/@cheesebam/ai-skills)
+[![license](https://img.shields.io/npm/l/@cheesebam/ai-skills)](LICENSE)
 
-| 분야 | 스킬 |
-|---|---|
-| [디자인·시각화](categories/design.md) | unslop-anything, anatomy, frontend-design |
-| [개발](categories/development.md) | superpowers, ponytail, ralph-loop, context7 |
-| [테스트·검증](categories/testing.md) | chrome-devtools-mcp |
-| [글쓰기](categories/writing.md) | humanizer, stop-slop-ko |
-| [문서·지식 관리](categories/knowledge.md) | obsidian-second-brain, convert-documents-to-markdown |
-| [스킬 관리](categories/tools.md) | find-skills |
-| [국내 서비스](categories/korea.md) | k-skill |
+A curated set of skills and plugins for AI coding agents such as Claude Code and Codex, grouped by category and installed with one command. Every entry is an existing public project; this package only collects them and runs their official installers.
 
-## 설치
+## Install
 
-Node.js가 있으면 아래 한 줄로 전부 받습니다. 스킬은 [skills CLI](https://github.com/vercel-labs/skills)로, 플러그인은 Claude Code의 `claude plugin`으로 설치합니다.
+Requires [Node.js](https://nodejs.org) 18 or later.
 
 ```bash
-npx -y github:cheesebam/ai-skills
+npx @cheesebam/ai-skills            # install everything
+npx @cheesebam/ai-skills design     # one category
+npx @cheesebam/ai-skills development writing   # several categories
+npx @cheesebam/ai-skills --list     # show categories without installing
 ```
 
-분야만 골라 받으려면 분야 이름을 붙입니다. 여러 개는 띄어 씁니다.
+`npx` downloads the installer, runs it once and leaves nothing behind. To keep the command around instead:
 
 ```bash
-npx -y github:cheesebam/ai-skills design
-npx -y github:cheesebam/ai-skills development writing
-npx -y github:cheesebam/ai-skills --list
+npm install -g @cheesebam/ai-skills
+ai-skills design
 ```
 
-| 분야 이름 | 받는 것 |
+### What the installer does
+
+- **Skills** are installed globally with the [skills CLI](https://github.com/vercel-labs/skills) (`npx skills add <repo> -g`). They land in `~/.agents/skills` and are linked into every supported agent (Claude Code, Codex, Cursor and others).
+- **Plugins** are installed with Claude Code's own CLI (`claude plugin marketplace add` + `claude plugin install`). If `claude` is not on your `PATH`, plugins are skipped and listed at the end.
+- The skills CLI shows a security report (Gen Agent Trust Hub, Socket, Snyk) for each skill before installing. Skills run with your agent's permissions, so read it.
+
+## Categories
+
+| Category | Contents |
 |---|---|
-| `design` | unslop-anything, anatomy, frontend-design (플러그인 포함) |
-| `development` | superpowers, ponytail, ralph-loop, context7 (플러그인, Claude Code 필요) |
-| `testing` | chrome-devtools-mcp (플러그인, Claude Code 필요) |
-| `writing` | humanizer, stop-slop-ko (플러그인, Claude Code 필요) |
+| `design` | unslop-anything, anatomy, frontend-design |
+| `development` | superpowers, ponytail, ralph-loop, context7 |
+| `testing` | chrome-devtools-mcp |
+| `writing` | humanizer, stop-slop-ko |
 | `knowledge` | obsidian-second-brain, convert-documents-to-markdown |
 | `tools` | find-skills |
-| `korea` | k-skill (플러그인, Claude Code 필요) |
+| `korea` | k-skill |
 
-하나만 받을 때는 각 스킬 링크의 설치 방법을 따릅니다. 목록은 `skills.json`에 있고, 설치 스크립트는 이 파일을 읽습니다.
+## Included skills and plugins
+
+| Name | Type | Category | What it does |
+|---|---|---|---|
+| [unslop-anything](https://github.com/erkamyaman/unslop-anything) | skill | design | Finds and fixes UI that looks AI-generated. |
+| [anatomy](https://github.com/wheresryan22/anatomy) | skill | design | Draws technical ideas as detailed isometric SVG figures. |
+| [frontend-design](https://github.com/anthropics/claude-plugins-official/tree/main/plugins/frontend-design) | plugin | design | Commits to one visual direction and builds UI with matching type, color and motion. |
+| [superpowers](https://github.com/obra/superpowers) | plugin | development | Planning, TDD, debugging and code-review workflows as skills. |
+| [ponytail](https://github.com/DietrichGebert/ponytail) | plugin | development | Keeps code to the simplest version that works; `/ponytail-review` flags over-engineering. |
+| [ralph-loop](https://github.com/anthropics/claude-plugins-official/tree/main/plugins/ralph-loop) | plugin | development | Repeats a prompt until a completion signal appears, e.g. until all tests pass. |
+| [context7](https://github.com/upstash/context7) | plugin | development | Pulls current, version-matched library docs into the agent's context. |
+| [chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) | plugin | testing | Lets the agent drive Chrome and read console, network and performance data. |
+| [humanizer](https://github.com/blader/humanizer) | skill | writing | Rewrites AI-sounding English prose in the writer's own voice. |
+| [stop-slop-ko](https://github.com/leeandev/stop-slop-ko) | plugin | writing | Removes AI tells from Korean documents; includes checkers for docx, pptx, xlsx and md. |
+| [obsidian-second-brain](https://github.com/eugeniughelbur/obsidian-second-brain) | skill | knowledge | Maintains an Obsidian vault: notes, dailies, kanban boards, decision logs. |
+| [convert-documents-to-markdown](https://github.com/firecrawl/anydoc) | skill | knowledge | Converts Word, PowerPoint, Excel and PDF files to Markdown. |
+| [find-skills](https://github.com/vercel-labs/skills) | skill | tools | Searches for and installs a skill that fits the task at hand. |
+| [k-skill](https://github.com/NomaDamas/k-skill) | plugin | korea | About 90 skills for Korean services (SRT/KTX booking, Daangn, Coupang and more). |
+
+Plugins need [Claude Code](https://docs.claude.com/en/docs/claude-code). After installing **obsidian-second-brain**, connect your vault:
+
+```bash
+bash ~/.claude/skills/obsidian-second-brain/scripts/setup.sh "<vault path>"
+```
+
+Korean descriptions with usage examples are in [`categories/`](https://github.com/cheesebam/ai-skills/tree/main/categories).
+
+## Installing a single entry
+
+Follow the install instructions in that project's repository (linked above). The full list, with each entry's source and plugin ID, is in [`skills.json`](skills.json); the installer reads that file.
+
+## License
+
+[MIT](LICENSE). Each included skill and plugin keeps its own license; see its repository.
