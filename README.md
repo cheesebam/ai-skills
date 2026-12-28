@@ -27,6 +27,7 @@ ai-skills design
 
 - **Skills** are installed globally with the [skills CLI](https://github.com/vercel-labs/skills) (`npx skills add <repo> -g`). They land in `~/.agents/skills` and are linked into every supported agent (Claude Code, Codex, Cursor and others).
 - **Plugins** are installed with Claude Code's own CLI (`claude plugin marketplace add` + `claude plugin install`). If `claude` is not on your `PATH`, plugins are skipped and listed at the end.
+- **MCP servers** (type `mcp`) ship their own binaries, so the installer does not install them. It prints the download and `claude mcp add` steps at the end.
 - The skills CLI shows a security report (Gen Agent Trust Hub, Socket, Snyk) for each skill before installing. Skills run with your agent's permissions, so read it.
 
 ## Categories
@@ -35,7 +36,7 @@ ai-skills design
 |---|---|
 | `design` | unslop-anything, anatomy, frontend-design |
 | `development` | superpowers, ponytail, ralph-loop, context7 |
-| `testing` | chrome-devtools-mcp |
+| `testing` | chrome-devtools-mcp, obscura |
 | `writing` | humanizer, stop-slop-ko |
 | `knowledge` | obsidian-second-brain, convert-documents-to-markdown |
 | `tools` | find-skills |
@@ -53,6 +54,7 @@ ai-skills design
 | [ralph-loop](https://github.com/anthropics/claude-plugins-official/tree/main/plugins/ralph-loop) | plugin | development | Repeats a prompt until a completion signal appears, e.g. until all tests pass. |
 | [context7](https://github.com/upstash/context7) | plugin | development | Pulls current, version-matched library docs into the agent's context. |
 | [chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) | plugin | testing | Lets the agent drive Chrome and read console, network and performance data. |
+| [obscura](https://github.com/h4ckf0r0day/obscura) | MCP server | testing | Lightweight headless browser (Rust, no Chrome needed) that agents drive over MCP or CDP. |
 | [humanizer](https://github.com/blader/humanizer) | skill | writing | Rewrites AI-sounding English prose in the writer's own voice. |
 | [stop-slop-ko](https://github.com/leeandev/stop-slop-ko) | plugin | writing | Removes AI tells from Korean documents; includes checkers for docx, pptx, xlsx and md. |
 | [obsidian-second-brain](https://github.com/eugeniughelbur/obsidian-second-brain) | skill | knowledge | Maintains an Obsidian vault: notes, dailies, kanban boards, decision logs. |
