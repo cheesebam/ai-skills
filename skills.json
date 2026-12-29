@@ -97,17 +97,35 @@
           "type": "skill",
           "source": "firecrawl/anydoc",
           "skill": "convert-documents-to-markdown"
+        },
+        {
+          "name": "claude-mem",
+          "type": "plugin",
+          "plugin": "claude-mem@thedotmack",
+          "marketplace": "thedotmack/claude-mem"
         }
       ]
     },
     "tools": {
-      "name": "스킬 관리",
+      "name": "에이전트 도구",
       "skills": [
         {
           "name": "find-skills",
           "type": "skill",
           "source": "vercel-labs/skills",
           "skill": "find-skills"
+        },
+        {
+          "name": "caveman",
+          "type": "plugin",
+          "plugin": "caveman@caveman",
+          "marketplace": "JuliusBrussee/caveman"
+        },
+        {
+          "name": "claude-hud",
+          "type": "plugin",
+          "plugin": "claude-hud@claude-hud",
+          "marketplace": "jarrodwatts/claude-hud"
         }
       ]
     },

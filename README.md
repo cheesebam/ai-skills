@@ -38,8 +38,8 @@ ai-skills design
 | `development` | superpowers, ponytail, ralph-loop, context7 |
 | `testing` | chrome-devtools-mcp, obscura |
 | `writing` | humanizer, stop-slop-ko |
-| `knowledge` | obsidian-second-brain, convert-documents-to-markdown |
-| `tools` | find-skills |
+| `knowledge` | obsidian-second-brain, convert-documents-to-markdown, claude-mem |
+| `tools` | find-skills, caveman, claude-hud |
 | `korea` | k-skill |
 
 ## Included skills and plugins
@@ -59,7 +59,10 @@ ai-skills design
 | [stop-slop-ko](https://github.com/leeandev/stop-slop-ko) | plugin | writing | Removes AI tells from Korean documents; includes checkers for docx, pptx, xlsx and md. |
 | [obsidian-second-brain](https://github.com/eugeniughelbur/obsidian-second-brain) | skill | knowledge | Maintains an Obsidian vault: notes, dailies, kanban boards, decision logs. |
 | [convert-documents-to-markdown](https://github.com/firecrawl/anydoc) | skill | knowledge | Converts Word, PowerPoint, Excel and PDF files to Markdown. |
+| [claude-mem](https://github.com/thedotmack/claude-mem) | plugin | knowledge | Carries what past sessions did into the next session. |
 | [find-skills](https://github.com/vercel-labs/skills) | skill | tools | Searches for and installs a skill that fits the task at hand. |
+| [caveman](https://github.com/JuliusBrussee/caveman) | plugin | tools | Makes the agent answer in fewer words; code and errors stay exact. |
+| [claude-hud](https://github.com/jarrodwatts/claude-hud) | plugin | tools | Status line with context usage, rate limits, tools and agents. |
 | [k-skill](https://github.com/NomaDamas/k-skill) | plugin | korea | About 90 skills for Korean services (SRT/KTX booking, Daangn, Coupang and more). |
 
 Plugins need [Claude Code](https://docs.claude.com/en/docs/claude-code). After installing **obsidian-second-brain**, connect your vault:
